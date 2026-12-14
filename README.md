@@ -1,9 +1,9 @@
 # ICT Project
 
 This is our ICT group project website, created collaboratively by our team.
-1. [**Amaan Fatima**](https://github.com)
-2. [**Zoya Shahid**](https://github.com)
-3. [**Alina Wasim**](https://github.com)
+1. [**Amaan Fatima**] (https://github.com)
+2. [**Zoya Shahid**] (https://github.com)
+3. [**Alina Wasim**] (https://github.com)
 
 
 ## Project Files
